@@ -106,6 +106,13 @@ SUPPLEMENT_CANONICAL = "http://hl7.dk/fhir/core/CodeSystem/icd10-danish-extensio
 
 # Canonical for the ICD-10 Danish-translation supplement (DK Core IG).
 ICD10_DA_CANONICAL = "http://hl7.dk/fhir/core/CodeSystem/icd10-da"
+# Mark the supplement as a global language pack. Without this the IG Publisher / HL7 validator sends it to the
+# terminology server as a tx-resource without a useSupplement parameter, so CodeSystem-level display validation
+# for displayLanguage=da ignores it and reports "Wrong Display Name" for the Danish text.
+SUPPLEMENT_EXTENSIONS = [
+    {"url": "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type", "valueString": "lang-pack"},
+    {"url": "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-global", "valueBoolean": True},
+]
 SKS_SHORT_LABEL_NOTE = (
     ' The Danish designations are the short code texts from the official SKS exchange format, '
     'limited to 60 characters; they may be abbreviated or truncated. Full code texts are '
@@ -1010,6 +1017,7 @@ def build_icd10_da_supplement(rows: list[dict], icd: Icd10, system: str,
     return {
         "resourceType": "CodeSystem",
         "id": canonical.rstrip("/").rsplit("/", 1)[-1],
+        "extension": SUPPLEMENT_EXTENSIONS,
         "url": canonical,
         "version": version,
         "name": "Icd10DanishTranslations",

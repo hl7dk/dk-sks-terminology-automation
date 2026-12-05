@@ -30,6 +30,13 @@ from sks_icd10_diff import fetch_icd10_codesystem
 KIAP_PAGE = "https://www.kiap.dk/praksis/icpc-2"
 SYSTEM = "http://hl7.org/fhir/sid/icpc-2"
 CANONICAL = "http://hl7.dk/fhir/core/CodeSystem/icpc2E-DK"
+# Mark the supplement as a global language pack. Without this the IG Publisher / HL7 validator sends it to the
+# terminology server as a tx-resource without a useSupplement parameter, so CodeSystem-level display validation
+# for displayLanguage=da ignores it and reports "Wrong Display Name" for the Danish text.
+SUPPLEMENT_EXTENSIONS = [
+    {"url": "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type", "valueString": "lang-pack"},
+    {"url": "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-global", "valueBoolean": True},
+]
 TX_BASE = "https://tx.fhir.org/r4"
 # Base concept kinds outside this supplement's symptom/diagnosis scope.
 OUT_OF_SCOPE_KINDS = {"chapter", "process"}
@@ -333,7 +340,7 @@ def build_supplement(labels: dict[str, str], release: Release, table: str, resol
         conflict_note = " Conflicting source labels are resolved as follows: " + "; ".join(
             f"{code}: {value}" for code, value in sorted(resolved.items())) + "."
     return {
-        "resourceType": "CodeSystem", "id": "icpc2E-DK", "url": CANONICAL,
+        "resourceType": "CodeSystem", "id": "icpc2E-DK", "extension": SUPPLEMENT_EXTENSIONS, "url": CANONICAL,
         "version": release.fhir_version, "name": "Icpc2DanishTranslations",
         "title": ("International Classification of Primary Care, second edition (1998), "
                   "Danish translations and coding guidance (from KiAP)"), "status": "active",

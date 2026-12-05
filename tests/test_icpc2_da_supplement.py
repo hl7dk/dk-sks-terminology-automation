@@ -142,6 +142,14 @@ class PublicationTests(unittest.TestCase):
         self.assertEqual(self.resource()["version"], "4.4.20260629")
         self.assertEqual(self.resource()["supplements"], icpc.SYSTEM + "|7.0")
 
+    def test_supplement_is_a_global_language_pack(self):
+        # Without these the IG Publisher validates Danish displays against the base system only.
+        extensions = {e["url"]: e for e in self.resource()["extension"]}
+        self.assertEqual(
+            extensions["http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"]["valueString"], "lang-pack")
+        self.assertIs(
+            extensions["http://hl7.org/fhir/StructureDefinition/codesystem-supplement-global"]["valueBoolean"], True)
+
     def test_no_change_keeps_published_bytes_but_real_label_change_writes(self):
         with tempfile.TemporaryDirectory() as directory:
             out = Path(directory) / "cs.json"
