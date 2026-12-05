@@ -69,6 +69,8 @@ import sys
 import urllib.parse
 import urllib.request
 
+import hl7_json
+
 # ---------------------------------------------------------------------------
 # Defaults
 # ---------------------------------------------------------------------------
@@ -1039,10 +1041,10 @@ def build_icd10_da_supplement(rows: list[dict], icd: Icd10, system: str,
             "codes) and live in the icd10-danish-extensions CodeSystem instead."
             + SKS_SHORT_LABEL_NOTE),
         "copyright": SKS_COPYRIGHT,
-        "caseSensitive": True,
+        # No caseSensitive and no count: the validator rejects a stated caseSensitive on a supplement, and a stated
+        # count is checked against the base system's count; the FHIR/packages copy leaves both out.
         "content": "supplement",
         "supplements": f"{system}|{icd.version}",
-        "count": len(concepts),
         "concept": concepts,
     }
 
@@ -1211,10 +1213,11 @@ def main(argv: list[str]) -> int:
     if source_rev:
         da_cs["date"] = source_rev
     da_json = os.path.join(args.out_dir, "CodeSystem-icd10-da.json")
-    with open(da_json, "w", encoding="utf-8") as fh:
-        json.dump(da_cs, fh, ensure_ascii=False, indent=2)
+    # HL7 tooling layout, so the file can go into FHIR/packages without a reformatting diff.
+    with open(da_json, "w", encoding="utf-8", newline="") as fh:
+        fh.write(hl7_json.dumps(da_cs))
     print(f"  wrote {da_json}  (CodeSystem 'supplement', "
-          f"{da_cs['count']:,} Danish ICD-10 displays)")
+          f"{len(da_cs['concept']):,} Danish ICD-10 displays)")
 
     print("[7/7] Building legacy SKS diagnosis CodeSystem (D-hierarchy) ...")
     sksd_version = args.sks_diagnoses_version or default_version

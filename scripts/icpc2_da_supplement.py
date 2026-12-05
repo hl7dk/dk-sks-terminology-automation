@@ -25,6 +25,7 @@ from dataclasses import dataclass
 from html.parser import HTMLParser
 from pathlib import Path
 
+import hl7_json
 from sks_icd10_diff import fetch_icd10_codesystem
 
 KIAP_PAGE = "https://www.kiap.dk/praksis/icpc-2"
@@ -366,7 +367,7 @@ def build_supplement(labels: dict[str, str], release: Release, table: str, resol
         ),
         "copyright": COPYRIGHT,
         "jurisdiction": [{"coding": [{"system": "urn:iso:std:iso:3166", "code": "DK", "display": "Denmark"}]}],
-        "content": "supplement", "supplements": f"{SYSTEM}|{base_version}", "count": len(labels),
+        "content": "supplement", "supplements": f"{SYSTEM}|{base_version}",
         "property": [
             {"code": prop, "uri": f"{CANONICAL}#{prop}",
              "description": f"{description} Danish source field: {field}; active preferred KiAP rows only.",
@@ -393,7 +394,8 @@ def write_resource(resource: dict, output: Path, only_if_changed: bool) -> bool:
         previous = json.loads(output.read_text(encoding="utf-8"))
         if semantic_content(previous) == semantic_content(resource):
             return False
-    atomic_write(output, (json.dumps(resource, ensure_ascii=False, indent=2) + "\n").encode("utf-8"))
+    # HL7 tooling layout, so the file can go into FHIR/packages without a reformatting diff.
+    atomic_write(output, hl7_json.dumps(resource).encode("utf-8"))
     return True
 
 

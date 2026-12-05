@@ -55,6 +55,13 @@ that release date for `date`. The update workflows retain the previous snapshot 
 metadata changes, so resources can legitimately retain different source dates.
 See [versioning and change detection](scripts/README.md) for the exact rules.
 
+The two supplements that go into `FHIR/packages` (`CodeSystem-icd10-da.json` and `CodeSystem-icpc2E-DK.json`) are
+written in the JSON layout of the HL7 tooling (`scripts/hl7_json.py`), so a regenerated file can be copied into a
+`fhir.tx.support` pull request without a reformatting diff. They carry no `caseSensitive` and no `count`: the
+validator rejects `caseSensitive` on a supplement, and the FHIR/packages copies leave both out. They are also marked
+as global language packs (`codesystem-supplement-type` and `codesystem-supplement-global`), which is what makes the
+IG Publisher apply them when it validates Danish displays.
+
 ## Scripts
 
 Run commands from the repository root. Use Python 3.10+; ICPC generation also
