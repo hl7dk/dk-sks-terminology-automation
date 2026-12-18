@@ -2,12 +2,12 @@
   "resourceType": "CodeSystem",
   "id": "sks-diagnoses",
   "url": "urn:oid:1.2.208.176.2.4.12",
-  "version": "2026-09-17",
+  "version": "2026-12-14",
   "name": "SKSDiagnoses",
   "title": "SKS Diagnoses - Danish ICD-10 diagnosis register (D-hierarchy)",
   "status": "active",
   "experimental": false,
-  "date": "2026-09-17",
+  "date": "2026-12-14",
   "publisher": "HL7 Denmark",
   "jurisdiction": [
     {
@@ -24,7 +24,7 @@
   "caseSensitive": true,
   "hierarchyMeaning": "is-a",
   "content": "complete",
-  "count": 25064,
+  "count": 25073,
   "property": [
     {
       "code": "status",
@@ -6213,7 +6213,7 @@
           "valueCode": "DA289"
         }
       ],
-      "display": "Andre dyreoverførte bakterielle infektioner IKA"
+      "display": "Andre zoonitiske bakterielle infektioner IKA"
     },
     {
       "code": "DA280",
@@ -6357,9 +6357,31 @@
         {
           "code": "parent",
           "valueCode": "DA28"
+        },
+        {
+          "code": "child",
+          "valueCode": "DA288A"
         }
       ],
-      "display": "Anden dyreoverført bakteriel infektion"
+      "display": "Anden zoonotisk bakteriel infektion"
+    },
+    {
+      "code": "DA288A",
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "DA288"
+        }
+      ],
+      "display": "Neoehrlichiose overført af flåt"
     },
     {
       "code": "DA289",
@@ -6377,7 +6399,7 @@
           "valueCode": "DA28"
         }
       ],
-      "display": "Dyreoverført bakteriel infektion UNS"
+      "display": "Zoonotisk bakteriel infektion UNS"
     },
     {
       "code": "DA30",
@@ -63893,6 +63915,30 @@
         {
           "code": "child",
           "valueCode": "DC833F"
+        },
+        {
+          "code": "child",
+          "valueCode": "DC833G"
+        },
+        {
+          "code": "child",
+          "valueCode": "DC833H"
+        },
+        {
+          "code": "child",
+          "valueCode": "DC833J"
+        },
+        {
+          "code": "child",
+          "valueCode": "DC833K"
+        },
+        {
+          "code": "child",
+          "valueCode": "DC833L"
+        },
+        {
+          "code": "child",
+          "valueCode": "DC833M"
         }
       ],
       "display": "Diffust storcellet B-celle lymfom"
@@ -63945,6 +63991,10 @@
           "valueDateTime": "2012-01-01"
         },
         {
+          "code": "validTo",
+          "valueDateTime": "2026-12-31"
+        },
+        {
           "code": "parent",
           "valueCode": "DC833"
         }
@@ -63961,6 +64011,10 @@
         {
           "code": "validFrom",
           "valueDateTime": "2012-01-01"
+        },
+        {
+          "code": "validTo",
+          "valueDateTime": "2026-12-31"
         },
         {
           "code": "parent",
@@ -64004,6 +64058,114 @@
         }
       ],
       "display": "T-cellerigt diffust storcellet B-celle lymfom"
+    },
+    {
+      "code": "DC833G",
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "DC833"
+        }
+      ],
+      "display": "CD20-negativt diffust storcellet B-celle lymfom"
+    },
+    {
+      "code": "DC833H",
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "DC833"
+        }
+      ],
+      "display": "EBV positivt diffust storcellet B-cellelymfom"
+    },
+    {
+      "code": "DC833J",
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "DC833"
+        }
+      ],
+      "display": "High-grade B-lymfom uden MYC og BCL2 rearrangement"
+    },
+    {
+      "code": "DC833K",
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "DC833"
+        }
+      ],
+      "display": "High-grade B-lymfom med MYC og BCL2 rearrangement"
+    },
+    {
+      "code": "DC833L",
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "DC833"
+        }
+      ],
+      "display": "Diffust storcellet B-celle lymfom, primær CNS-variant"
+    },
+    {
+      "code": "DC833M",
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "DC833"
+        }
+      ],
+      "display": "Diffust storcellet B-lymfom, primær kutan variant"
     },
     {
       "code": "DC834",
@@ -161603,9 +161765,31 @@
         {
           "code": "parent",
           "valueCode": "DG63"
+        },
+        {
+          "code": "child",
+          "valueCode": "DG631A"
         }
       ],
       "display": "Polyneuropati v. neoplastisk sygdom klassificeret andetsteds"
+    },
+    {
+      "code": "DG631A",
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "DG631"
+        }
+      ],
+      "display": "POEMS-syndrom"
     },
     {
       "code": "DG632",
@@ -259901,7 +260085,7 @@
           "valueCode": "DL059"
         }
       ],
-      "display": "Hårrede over halebenet"
+      "display": "Pilonidalcyste"
     },
     {
       "code": "DL050",
@@ -521584,6 +521768,10 @@
         },
         {
           "code": "child",
+          "valueCode": "DZ048M"
+        },
+        {
+          "code": "child",
           "valueCode": "DZ048S"
         },
         {
@@ -521758,6 +521946,24 @@
         }
       ],
       "display": "Kontakt mhp. vurdering af fysisk funktionsevne"
+    },
+    {
+      "code": "DZ048M",
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2025-07-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "DZ048"
+        }
+      ],
+      "display": "Kontakt som led i igangvær. medikamentel vægttabsbehandling"
     },
     {
       "code": "DZ048S",

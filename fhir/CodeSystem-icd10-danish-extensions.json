@@ -2,12 +2,12 @@
   "resourceType": "CodeSystem",
   "id": "icd10-danish-extensions",
   "url": "http://hl7.dk/fhir/core/CodeSystem/icd10-danish-extensions",
-  "version": "2026-09-17",
+  "version": "2026-12-14",
   "name": "Icd10DanishExtensions",
   "title": "Danish extensions and deviations to ICD-10",
   "status": "active",
   "experimental": false,
-  "date": "2026-09-17",
+  "date": "2026-12-14",
   "publisher": "HL7 Denmark",
   "jurisdiction": [
     {
@@ -24,7 +24,7 @@
   "caseSensitive": true,
   "hierarchyMeaning": "is-a",
   "content": "complete",
-  "count": 14501,
+  "count": 14510,
   "property": [
     {
       "code": "deviationType",
@@ -3828,6 +3828,36 @@
         }
       ],
       "display": "Yersinia eksantem"
+    },
+    {
+      "code": "A28.8A",
+      "property": [
+        {
+          "code": "deviationType",
+          "valueCode": "extension"
+        },
+        {
+          "code": "sksCode",
+          "valueCode": "DA288A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "baseCategory",
+          "valueCode": "A28"
+        },
+        {
+          "code": "icd10Chapter",
+          "valueCode": "I"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        }
+      ],
+      "display": "Neoehrlichiose overført af flåt"
     },
     {
       "code": "A31.0A",
@@ -47913,6 +47943,10 @@
         {
           "code": "validFrom",
           "valueDateTime": "2012-01-01"
+        },
+        {
+          "code": "validTo",
+          "valueDateTime": "2026-12-31"
         }
       ],
       "display": "Centroblastært diffust storcellet B-celle lymfom"
@@ -47943,6 +47977,10 @@
         {
           "code": "validFrom",
           "valueDateTime": "2012-01-01"
+        },
+        {
+          "code": "validTo",
+          "valueDateTime": "2026-12-31"
         }
       ],
       "display": "Immunoblastært diffust storcellet B-celle lymfom"
@@ -48006,6 +48044,186 @@
         }
       ],
       "display": "T-cellerigt diffust storcellet B-celle lymfom"
+    },
+    {
+      "code": "C83.3G",
+      "property": [
+        {
+          "code": "deviationType",
+          "valueCode": "extension"
+        },
+        {
+          "code": "sksCode",
+          "valueCode": "DC833G"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "baseCategory",
+          "valueCode": "C83"
+        },
+        {
+          "code": "icd10Chapter",
+          "valueCode": "II"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        }
+      ],
+      "display": "CD20-negativt diffust storcellet B-celle lymfom"
+    },
+    {
+      "code": "C83.3H",
+      "property": [
+        {
+          "code": "deviationType",
+          "valueCode": "extension"
+        },
+        {
+          "code": "sksCode",
+          "valueCode": "DC833H"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "baseCategory",
+          "valueCode": "C83"
+        },
+        {
+          "code": "icd10Chapter",
+          "valueCode": "II"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        }
+      ],
+      "display": "EBV positivt diffust storcellet B-cellelymfom"
+    },
+    {
+      "code": "C83.3J",
+      "property": [
+        {
+          "code": "deviationType",
+          "valueCode": "extension"
+        },
+        {
+          "code": "sksCode",
+          "valueCode": "DC833J"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "baseCategory",
+          "valueCode": "C83"
+        },
+        {
+          "code": "icd10Chapter",
+          "valueCode": "II"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        }
+      ],
+      "display": "High-grade B-lymfom uden MYC og BCL2 rearrangement"
+    },
+    {
+      "code": "C83.3K",
+      "property": [
+        {
+          "code": "deviationType",
+          "valueCode": "extension"
+        },
+        {
+          "code": "sksCode",
+          "valueCode": "DC833K"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "baseCategory",
+          "valueCode": "C83"
+        },
+        {
+          "code": "icd10Chapter",
+          "valueCode": "II"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        }
+      ],
+      "display": "High-grade B-lymfom med MYC og BCL2 rearrangement"
+    },
+    {
+      "code": "C83.3L",
+      "property": [
+        {
+          "code": "deviationType",
+          "valueCode": "extension"
+        },
+        {
+          "code": "sksCode",
+          "valueCode": "DC833L"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "baseCategory",
+          "valueCode": "C83"
+        },
+        {
+          "code": "icd10Chapter",
+          "valueCode": "II"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        }
+      ],
+      "display": "Diffust storcellet B-celle lymfom, primær CNS-variant"
+    },
+    {
+      "code": "C83.3M",
+      "property": [
+        {
+          "code": "deviationType",
+          "valueCode": "extension"
+        },
+        {
+          "code": "sksCode",
+          "valueCode": "DC833M"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "baseCategory",
+          "valueCode": "C83"
+        },
+        {
+          "code": "icd10Chapter",
+          "valueCode": "II"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        }
+      ],
+      "display": "Diffust storcellet B-lymfom, primær kutan variant"
     },
     {
       "code": "C83.4",
@@ -132304,6 +132522,36 @@
         }
       ],
       "display": "Polyneuropathia, Lyme's sygdom"
+    },
+    {
+      "code": "G63.1A",
+      "property": [
+        {
+          "code": "deviationType",
+          "valueCode": "extension"
+        },
+        {
+          "code": "sksCode",
+          "valueCode": "DG631A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "baseCategory",
+          "valueCode": "G63"
+        },
+        {
+          "code": "icd10Chapter",
+          "valueCode": "VI"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        }
+      ],
+      "display": "POEMS-syndrom"
     },
     {
       "code": "G63.8A",
@@ -439358,6 +439606,36 @@
         }
       ],
       "display": "Kontakt mhp. vurdering af fysisk funktionsevne"
+    },
+    {
+      "code": "Z04.8M",
+      "property": [
+        {
+          "code": "deviationType",
+          "valueCode": "extension"
+        },
+        {
+          "code": "sksCode",
+          "valueCode": "DZ048M"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "baseCategory",
+          "valueCode": "Z04"
+        },
+        {
+          "code": "icd10Chapter",
+          "valueCode": "XXI"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2025-07-01"
+        }
+      ],
+      "display": "Kontakt som led i igangvær. medikamentel vægttabsbehandling"
     },
     {
       "code": "Z04.8S",
