@@ -2,12 +2,12 @@
   "resourceType": "CodeSystem",
   "id": "sks",
   "url": "urn:oid:1.2.208.176.2.4",
-  "version": "2026-09-17",
+  "version": "2026-12-14",
   "name": "SKS",
   "title": "SKS - Sundhedsvaesenets Klassifikations System (Danish)",
   "status": "active",
   "experimental": false,
-  "date": "2026-09-17",
+  "date": "2026-12-14",
   "publisher": "HL7 Denmark",
   "jurisdiction": [
     {
@@ -24,7 +24,7 @@
   "caseSensitive": true,
   "hierarchyMeaning": "is-a",
   "content": "fragment",
-  "count": 38157,
+  "count": 38309,
   "property": [
     {
       "code": "register",
@@ -101,6 +101,10 @@
         {
           "code": "child",
           "valueCode": "AJ"
+        },
+        {
+          "code": "child",
+          "valueCode": "AK"
         },
         {
           "code": "child",
@@ -1469,6 +1473,10 @@
         {
           "code": "child",
           "valueCode": "AFH"
+        },
+        {
+          "code": "child",
+          "valueCode": "AFM"
         },
         {
           "code": "child",
@@ -22622,6 +22630,572 @@
       "display": "Hjerteklapsygdom og hjertesvigt: pakkeforløb slut, pt. ønske"
     },
     {
+      "code": "AFM",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-10-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AF"
+        },
+        {
+          "code": "child",
+          "valueCode": "AFM01"
+        }
+      ],
+      "display": "Markører beh af let/moderat depr/angst for personer 18-24 år"
+    },
+    {
+      "code": "AFM01",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-10-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AFM"
+        },
+        {
+          "code": "child",
+          "valueCode": "AFM01A"
+        },
+        {
+          "code": "child",
+          "valueCode": "AFM01B"
+        },
+        {
+          "code": "child",
+          "valueCode": "AFM01C"
+        },
+        {
+          "code": "child",
+          "valueCode": "AFM01F"
+        },
+        {
+          "code": "child",
+          "valueCode": "AFM01X"
+        }
+      ],
+      "display": "Markører for beh. af let/moderat depression/angst, 18-24 år"
+    },
+    {
+      "code": "AFM01A",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-10-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AFM01"
+        },
+        {
+          "code": "child",
+          "valueCode": "AFM01A1"
+        },
+        {
+          "code": "child",
+          "valueCode": "AFM01A2"
+        }
+      ],
+      "display": "Markører, henv. til beh. af let/moderat depr/angst, 18-24 år"
+    },
+    {
+      "code": "AFM01A1",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-10-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AFM01A"
+        }
+      ],
+      "display": "Henvist til beh. af let/moderat depression/angst, 18-24 år"
+    },
+    {
+      "code": "AFM01A2",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-10-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AFM01A"
+        }
+      ],
+      "display": "Henv. til beh., omvisiteret fra anden enhed, LMDA, 18-24 år"
+    },
+    {
+      "code": "AFM01B",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-10-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AFM01"
+        },
+        {
+          "code": "child",
+          "valueCode": "AFM01B1"
+        },
+        {
+          "code": "child",
+          "valueCode": "AFM01B2"
+        },
+        {
+          "code": "child",
+          "valueCode": "AFM01B8"
+        }
+      ],
+      "display": "Markører for omvisitering ifm. behandling af LMDA, 18-24 år"
+    },
+    {
+      "code": "AFM01B1",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-10-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AFM01B"
+        },
+        {
+          "code": "child",
+          "valueCode": "AFM01B1A"
+        },
+        {
+          "code": "child",
+          "valueCode": "AFM01B1B"
+        },
+        {
+          "code": "child",
+          "valueCode": "AFM01B1C"
+        }
+      ],
+      "display": "Omvis til beh, privat regi, let/moderat depr/angst, 18-24 år"
+    },
+    {
+      "code": "AFM01B1A",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-10-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AFM01B1"
+        }
+      ],
+      "display": "Omvis beh, privat regi, tilbudt beh før 30 dg, LMDA 18-24 år"
+    },
+    {
+      "code": "AFM01B1B",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-10-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AFM01B1"
+        }
+      ],
+      "display": "Omvis beh, priv regi, ikke tilb beh før 30 dg, LMDA 18-24 år"
+    },
+    {
+      "code": "AFM01B1C",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-10-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AFM01B1"
+        }
+      ],
+      "display": "Omvis til beh. i privat regi, fortsat beh., LMDA, 18-24 år"
+    },
+    {
+      "code": "AFM01B2",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-10-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AFM01B"
+        }
+      ],
+      "display": "Omvis til beh. i an.reg, internetbaseret beh, LMDA, 18-24 år"
+    },
+    {
+      "code": "AFM01B8",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-10-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AFM01B"
+        }
+      ],
+      "display": "Omvisiteres til anden reg., anden behandling, LMDA, 18-24 år"
+    },
+    {
+      "code": "AFM01C",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-10-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AFM01"
+        },
+        {
+          "code": "child",
+          "valueCode": "AFM01C1"
+        },
+        {
+          "code": "child",
+          "valueCode": "AFM01C2"
+        }
+      ],
+      "display": "Markører vedr. beh.tilbud iht. ptt rettighed, LMDA, 18-24 år"
+    },
+    {
+      "code": "AFM01C1",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-10-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AFM01C"
+        }
+      ],
+      "display": "Tilbudt behandling inden for 30 dage, LMDA, 18-24 år"
+    },
+    {
+      "code": "AFM01C2",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-10-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AFM01C"
+        }
+      ],
+      "display": "Ikke tilbudt behandling inden for 30 dage, LMDA, 18-24 år"
+    },
+    {
+      "code": "AFM01F",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-10-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AFM01"
+        }
+      ],
+      "display": "Behandling start, let/moderat depression/angst, 18-24 år"
+    },
+    {
+      "code": "AFM01X",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-10-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AFM01"
+        },
+        {
+          "code": "child",
+          "valueCode": "AFM01X1"
+        },
+        {
+          "code": "child",
+          "valueCode": "AFM01X2"
+        }
+      ],
+      "display": "Markører for venteperiode afsluttet, LMDA, 18-24 år"
+    },
+    {
+      "code": "AFM01X1",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-10-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AFM01X"
+        }
+      ],
+      "display": "Venteperiode afsluttet, klinisk begrundelse, LMDA, 18-24 år"
+    },
+    {
+      "code": "AFM01X2",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-10-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AFM01X"
+        }
+      ],
+      "display": "Venteperiode afsluttet, patientens ønske, LMDA, 18-24 år"
+    },
+    {
       "code": "AFV",
       "property": [
         {
@@ -27490,6 +28064,10 @@
         },
         {
           "code": "child",
+          "valueCode": "AJD"
+        },
+        {
+          "code": "child",
           "valueCode": "AJE"
         },
         {
@@ -27714,6 +28292,212 @@
       "display": "Hjemmeophold ved truende for tidlig fødsel, slut"
     },
     {
+      "code": "AJD",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AJ"
+        },
+        {
+          "code": "child",
+          "valueCode": "AJD01"
+        },
+        {
+          "code": "child",
+          "valueCode": "AJD98"
+        }
+      ],
+      "display": "Markører for online/internetbaseret behandling"
+    },
+    {
+      "code": "AJD01",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AJD"
+        },
+        {
+          "code": "child",
+          "valueCode": "AJD01A"
+        },
+        {
+          "code": "child",
+          "valueCode": "AJD01X"
+        }
+      ],
+      "display": "Markører for internetbaseret terapi"
+    },
+    {
+      "code": "AJD01A",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AJD01"
+        }
+      ],
+      "display": "Internetbaseret terapi, start"
+    },
+    {
+      "code": "AJD01X",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AJD01"
+        }
+      ],
+      "display": "Internetbaseret terapi, slut"
+    },
+    {
+      "code": "AJD98",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AJD"
+        },
+        {
+          "code": "child",
+          "valueCode": "AJD98A"
+        },
+        {
+          "code": "child",
+          "valueCode": "AJD98X"
+        }
+      ],
+      "display": "Markører for anden internetbaseret behandling"
+    },
+    {
+      "code": "AJD98A",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AJD98"
+        }
+      ],
+      "display": "Anden internetbaseret behandling, start"
+    },
+    {
+      "code": "AJD98X",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AJD98"
+        }
+      ],
+      "display": "Anden internetbaseret behandling, slut"
+    },
+    {
       "code": "AJE",
       "property": [
         {
@@ -27747,6 +28531,30 @@
         {
           "code": "child",
           "valueCode": "AJE03"
+        },
+        {
+          "code": "child",
+          "valueCode": "AJE20"
+        },
+        {
+          "code": "child",
+          "valueCode": "AJE25"
+        },
+        {
+          "code": "child",
+          "valueCode": "AJE35"
+        },
+        {
+          "code": "child",
+          "valueCode": "AJE38"
+        },
+        {
+          "code": "child",
+          "valueCode": "AJE40"
+        },
+        {
+          "code": "child",
+          "valueCode": "AJE41"
         },
         {
           "code": "child",
@@ -28072,6 +28880,852 @@
         }
       ],
       "display": "High-flow ilt-behandling i hjemmet, slut"
+    },
+    {
+      "code": "AJE20",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AJE"
+        },
+        {
+          "code": "child",
+          "valueCode": "AJE20A"
+        },
+        {
+          "code": "child",
+          "valueCode": "AJE20X"
+        }
+      ],
+      "display": "Markører for antibiotisk IV-hjemmebehandling"
+    },
+    {
+      "code": "AJE20A",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AJE20"
+        },
+        {
+          "code": "child",
+          "valueCode": "AJE20AK"
+        },
+        {
+          "code": "child",
+          "valueCode": "AJE20AS"
+        }
+      ],
+      "display": "Antibiotisk IV-hjemmebehandling, start"
+    },
+    {
+      "code": "AJE20AK",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AJE20A"
+        }
+      ],
+      "display": "Antibiotisk IV-hjemmebeh., start, kommunalt administreret"
+    },
+    {
+      "code": "AJE20AS",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AJE20A"
+        }
+      ],
+      "display": "Antibiotisk IV-hjemmebehandling, start, selvadministreret"
+    },
+    {
+      "code": "AJE20X",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AJE20"
+        }
+      ],
+      "display": "Antibiotisk IV-hjemmebehandling, slut"
+    },
+    {
+      "code": "AJE25",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AJE"
+        },
+        {
+          "code": "child",
+          "valueCode": "AJE25A"
+        },
+        {
+          "code": "child",
+          "valueCode": "AJE25X"
+        }
+      ],
+      "display": "Markører for cytostatisk IV-hjemmebehandling"
+    },
+    {
+      "code": "AJE25A",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AJE25"
+        },
+        {
+          "code": "child",
+          "valueCode": "AJE25AK"
+        },
+        {
+          "code": "child",
+          "valueCode": "AJE25AS"
+        }
+      ],
+      "display": "Cytostatisk IV-hjemmebehandling, start"
+    },
+    {
+      "code": "AJE25AK",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AJE25A"
+        }
+      ],
+      "display": "Cytostatisk IV-hjemmebeh., start, kommunalt administreret"
+    },
+    {
+      "code": "AJE25AS",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AJE25A"
+        }
+      ],
+      "display": "Cytostatisk IV-hjemmebehandling, start, selvadministreret"
+    },
+    {
+      "code": "AJE25X",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AJE25"
+        }
+      ],
+      "display": "Cytostatisk IV-hjemmebehandling, slut"
+    },
+    {
+      "code": "AJE35",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AJE"
+        },
+        {
+          "code": "child",
+          "valueCode": "AJE35A"
+        },
+        {
+          "code": "child",
+          "valueCode": "AJE35X"
+        }
+      ],
+      "display": "Markører for væskebehandling i hjemmet"
+    },
+    {
+      "code": "AJE35A",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AJE35"
+        },
+        {
+          "code": "child",
+          "valueCode": "AJE35AK"
+        },
+        {
+          "code": "child",
+          "valueCode": "AJE35AS"
+        }
+      ],
+      "display": "Væskebehandling i hjemmet, start"
+    },
+    {
+      "code": "AJE35AK",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AJE35A"
+        }
+      ],
+      "display": "Væskebehandling i hjemmet, start, kommunalt administreret"
+    },
+    {
+      "code": "AJE35AS",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AJE35A"
+        }
+      ],
+      "display": "Væskebehandling i hjemmet, start, selvadministreret"
+    },
+    {
+      "code": "AJE35X",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AJE35"
+        }
+      ],
+      "display": "Væskebehandling i hjemmet, slut"
+    },
+    {
+      "code": "AJE38",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AJE"
+        },
+        {
+          "code": "child",
+          "valueCode": "AJE38A"
+        },
+        {
+          "code": "child",
+          "valueCode": "AJE38X"
+        }
+      ],
+      "display": "Markører for anden medicinsk IV-hjemmebehandling"
+    },
+    {
+      "code": "AJE38A",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AJE38"
+        },
+        {
+          "code": "child",
+          "valueCode": "AJE38AK"
+        },
+        {
+          "code": "child",
+          "valueCode": "AJE38AS"
+        }
+      ],
+      "display": "Anden medicinsk IV-hjemmebehandling, start"
+    },
+    {
+      "code": "AJE38AK",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AJE38A"
+        }
+      ],
+      "display": "Anden medicinsk IV-hjemmebeh, start, kommunalt administreret"
+    },
+    {
+      "code": "AJE38AS",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AJE38A"
+        }
+      ],
+      "display": "Anden medicinsk IV-hjemmebeh., start, selvadministreret"
+    },
+    {
+      "code": "AJE38X",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AJE38"
+        }
+      ],
+      "display": "Anden medicinsk IV-hjemmebehandling, slut"
+    },
+    {
+      "code": "AJE40",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AJE"
+        },
+        {
+          "code": "child",
+          "valueCode": "AJE40A"
+        },
+        {
+          "code": "child",
+          "valueCode": "AJE40X"
+        }
+      ],
+      "display": "Markører for hjemmehæmodialyse"
+    },
+    {
+      "code": "AJE40A",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AJE40"
+        }
+      ],
+      "display": "Hjemmehæmodialyse, start"
+    },
+    {
+      "code": "AJE40X",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AJE40"
+        }
+      ],
+      "display": "Hjemmehæmodialyse, slut"
+    },
+    {
+      "code": "AJE41",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AJE"
+        },
+        {
+          "code": "child",
+          "valueCode": "AJE41A"
+        },
+        {
+          "code": "child",
+          "valueCode": "AJE41X"
+        }
+      ],
+      "display": "Markører for peritoneal hjemmedialyse"
+    },
+    {
+      "code": "AJE41A",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AJE41"
+        },
+        {
+          "code": "child",
+          "valueCode": "AJE41A1"
+        },
+        {
+          "code": "child",
+          "valueCode": "AJE41A2"
+        },
+        {
+          "code": "child",
+          "valueCode": "AJE41A3"
+        }
+      ],
+      "display": "Peritoneal hjemmedialyse, start"
+    },
+    {
+      "code": "AJE41A1",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AJE41A"
+        }
+      ],
+      "display": "Kontinuerlig peritoneal hjemmedialyse(CAPD), start"
+    },
+    {
+      "code": "AJE41A2",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AJE41A"
+        }
+      ],
+      "display": "Automatiseret peritoneal hjemmedialyse(APD), start"
+    },
+    {
+      "code": "AJE41A3",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AJE41A"
+        }
+      ],
+      "display": "Assist. automatiseret peritoneal hjemmedialyse(AAPD), start"
+    },
+    {
+      "code": "AJE41X",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AJE41"
+        }
+      ],
+      "display": "Peritoneal hjemmedialyse, slut"
     },
     {
       "code": "AJE98",
@@ -28842,6 +30496,572 @@
       "display": "Koordineret forløb vedr. rusmiddelbehandling, slut"
     },
     {
+      "code": "AK",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-11-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "A"
+        },
+        {
+          "code": "child",
+          "valueCode": "AKA"
+        },
+        {
+          "code": "child",
+          "valueCode": "AKB"
+        },
+        {
+          "code": "child",
+          "valueCode": "AKC"
+        },
+        {
+          "code": "child",
+          "valueCode": "AKD"
+        }
+      ],
+      "display": "Markører for forløb i borgernær sundhed"
+    },
+    {
+      "code": "AKA",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-11-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AK"
+        },
+        {
+          "code": "child",
+          "valueCode": "AKA01"
+        },
+        {
+          "code": "child",
+          "valueCode": "AKA02"
+        }
+      ],
+      "display": "Markører for forløb på sundheds- og omsorgsplads"
+    },
+    {
+      "code": "AKA01",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-11-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AKA"
+        },
+        {
+          "code": "child",
+          "valueCode": "AKA01A"
+        },
+        {
+          "code": "child",
+          "valueCode": "AKA01S"
+        },
+        {
+          "code": "child",
+          "valueCode": "AKA01X"
+        }
+      ],
+      "display": "Markører for forløb på sundheds- og omsorgsplads"
+    },
+    {
+      "code": "AKA01A",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-11-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AKA01"
+        }
+      ],
+      "display": "Henvist til sundheds- og omsorgsplads"
+    },
+    {
+      "code": "AKA01S",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-11-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AKA01"
+        }
+      ],
+      "display": "Sundhedsfagligt afsluttet på sundheds- og omsorgsplads"
+    },
+    {
+      "code": "AKA01X",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-11-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AKA01"
+        }
+      ],
+      "display": "Ikke sundhedsfagligt afsluttet på sundheds- og omsorgsplads"
+    },
+    {
+      "code": "AKA02",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-11-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AKA"
+        },
+        {
+          "code": "child",
+          "valueCode": "AKA02H"
+        },
+        {
+          "code": "child",
+          "valueCode": "AKA02X"
+        }
+      ],
+      "display": "Markører til brug i overgangsperiode, vedr. SOP"
+    },
+    {
+      "code": "AKA02H",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-11-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AKA02"
+        }
+      ],
+      "display": "Ophold på SOP i horisontalt samarbejde, start"
+    },
+    {
+      "code": "AKA02X",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-11-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AKA02"
+        }
+      ],
+      "display": "Ophold på SOP i horisontalt samarbejde, slut"
+    },
+    {
+      "code": "AKB",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-11-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AK"
+        },
+        {
+          "code": "child",
+          "valueCode": "AKB01"
+        }
+      ],
+      "display": "Markører for forløb med akutsygepleje"
+    },
+    {
+      "code": "AKB01",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-11-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AKB"
+        },
+        {
+          "code": "child",
+          "valueCode": "AKB01A"
+        }
+      ],
+      "display": "Markører for forløb med akutsygepleje"
+    },
+    {
+      "code": "AKB01A",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-11-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AKB01"
+        }
+      ],
+      "display": "Henvist til akutsygepleje"
+    },
+    {
+      "code": "AKC",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-11-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AK"
+        },
+        {
+          "code": "child",
+          "valueCode": "AKC01"
+        }
+      ],
+      "display": "Markører for forløb med patientrettet forebyggelse"
+    },
+    {
+      "code": "AKC01",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-11-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AKC"
+        },
+        {
+          "code": "child",
+          "valueCode": "AKC01A"
+        },
+        {
+          "code": "child",
+          "valueCode": "AKC01B"
+        }
+      ],
+      "display": "Markører for forløb med patientrettet forebyggelse"
+    },
+    {
+      "code": "AKC01A",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-11-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AKC01"
+        }
+      ],
+      "display": "Henvist til patientrettet forebyggelse"
+    },
+    {
+      "code": "AKC01B",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-11-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AKC01"
+        }
+      ],
+      "display": "Patientrettet forebyggelse, indsats start"
+    },
+    {
+      "code": "AKD",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-11-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AK"
+        },
+        {
+          "code": "child",
+          "valueCode": "AKD01"
+        }
+      ],
+      "display": "Markører for forløb m rehabilitering på specialiseret niveau"
+    },
+    {
+      "code": "AKD01",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-11-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AKD"
+        },
+        {
+          "code": "child",
+          "valueCode": "AKD01A"
+        }
+      ],
+      "display": "Markører for forløb m rehabilitering på specialiseret niveau"
+    },
+    {
+      "code": "AKD01A",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-11-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AKD01"
+        }
+      ],
+      "display": "Henvist til rehabilitering på specialiseret niveau"
+    },
+    {
       "code": "AL",
       "property": [
         {
@@ -29104,6 +31324,10 @@
         },
         {
           "code": "child",
+          "valueCode": "ALAC05"
+        },
+        {
+          "code": "child",
           "valueCode": "ALAC20"
         },
         {
@@ -29150,6 +31374,32 @@
         }
       ],
       "display": "afsluttet til klinisk enhed"
+    },
+    {
+      "code": "ALAC05",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-11-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "ALAC"
+        }
+      ],
+      "display": "afsluttet til borgernær sundhed"
     },
     {
       "code": "ALAC20",
@@ -29343,6 +31593,10 @@
         {
           "code": "child",
           "valueCode": "ALAL61"
+        },
+        {
+          "code": "child",
+          "valueCode": "ALAL71"
         },
         {
           "code": "child",
@@ -29610,6 +31864,32 @@
         }
       ],
       "display": "Screeninger"
+    },
+    {
+      "code": "ALAL71",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-11-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "ALAL"
+        }
+      ],
+      "display": "Borgernær Sundhed"
     },
     {
       "code": "ALAL90",
@@ -30484,11 +32764,19 @@
         },
         {
           "code": "child",
+          "valueCode": "ALDA25"
+        },
+        {
+          "code": "child",
           "valueCode": "ALDA30"
         },
         {
           "code": "child",
           "valueCode": "ALDA31"
+        },
+        {
+          "code": "child",
+          "valueCode": "ALDA35"
         },
         {
           "code": "child",
@@ -30588,6 +32876,32 @@
       "display": "klinisk enhed"
     },
     {
+      "code": "ALDA25",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-11-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "ALDA"
+        }
+      ],
+      "display": "borgernær sundhed"
+    },
+    {
       "code": "ALDA30",
       "property": [
         {
@@ -30638,6 +32952,32 @@
         }
       ],
       "display": "praktiserende speciallæge"
+    },
+    {
+      "code": "ALDA35",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-11-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "ALDA"
+        }
+      ],
+      "display": "kommune"
     },
     {
       "code": "ALDA40",
@@ -30735,6 +33075,10 @@
         {
           "code": "validFrom",
           "valueDateTime": "2018-07-01"
+        },
+        {
+          "code": "validTo",
+          "valueDateTime": "2026-12-31"
         },
         {
           "code": "parent",
@@ -31188,6 +33532,10 @@
         },
         {
           "code": "child",
+          "valueCode": "ALFA1"
+        },
+        {
+          "code": "child",
           "valueCode": "ALFA2"
         },
         {
@@ -31213,9 +33561,159 @@
         {
           "code": "child",
           "valueCode": "ALFA8"
+        },
+        {
+          "code": "child",
+          "valueCode": "ALFA9"
         }
       ],
       "display": "Betalingsaftale"
+    },
+    {
+      "code": "ALFA1",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-11-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "ALFA"
+        },
+        {
+          "code": "child",
+          "valueCode": "ALFA10"
+        },
+        {
+          "code": "child",
+          "valueCode": "ALFA11"
+        },
+        {
+          "code": "child",
+          "valueCode": "ALFA12"
+        },
+        {
+          "code": "child",
+          "valueCode": "ALFA13"
+        }
+      ],
+      "display": "Betalingsaftaler vedr. Borgernær Sundhed"
+    },
+    {
+      "code": "ALFA10",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-11-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "ALFA1"
+        }
+      ],
+      "display": "Sundhedsloven §118e (SOP)"
+    },
+    {
+      "code": "ALFA11",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-11-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "ALFA1"
+        }
+      ],
+      "display": "Sundhedsloven §138a (Akutsygepleje)"
+    },
+    {
+      "code": "ALFA12",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-11-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "ALFA1"
+        }
+      ],
+      "display": "Sundhedsloven §119 stk. 3 (Patientrettet forebyggelse)"
+    },
+    {
+      "code": "ALFA13",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-11-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "ALFA1"
+        }
+      ],
+      "display": "Sundhedsloven §139b (Rehabilitering, specialiseret niveau)"
     },
     {
       "code": "ALFA2",
@@ -31398,6 +33896,62 @@
         }
       ],
       "display": "betalingsaftale uafklaret"
+    },
+    {
+      "code": "ALFA9",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-10-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "ALFA"
+        },
+        {
+          "code": "child",
+          "valueCode": "ALFA90"
+        }
+      ],
+      "display": "Andre betalingsaftaler"
+    },
+    {
+      "code": "ALFA90",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-10-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "ALFA9"
+        }
+      ],
+      "display": "Sundhedsloven §73j (let/moderat depression/angst, 18-24 år)"
     },
     {
       "code": "ALFB",
@@ -32795,7 +35349,7 @@
           "valueCode": "ALFC"
         }
       ],
-      "display": "specialiseringsniveau uoplyst"
+      "display": "specialiseringsniveau ikke relevant"
     },
     {
       "code": "ALG",
@@ -41097,6 +43651,10 @@
         {
           "code": "child",
           "valueCode": "APFW2"
+        },
+        {
+          "code": "child",
+          "valueCode": "APFW3"
         }
       ],
       "display": "Andre behandlere"
@@ -41178,6 +43736,32 @@
         }
       ],
       "display": "Audiologopæd"
+    },
+    {
+      "code": "APFW3",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2021-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "APFW"
+        }
+      ],
+      "display": "Medhjælp til beh. (uden autorisation, m. uddelegeret ansvar)"
     },
     {
       "code": "APG",
@@ -57021,6 +59605,10 @@
         {
           "code": "child",
           "valueCode": "AWA1"
+        },
+        {
+          "code": "child",
+          "valueCode": "AWA2"
         }
       ],
       "display": "Færdigbehandlet"
@@ -57050,6 +59638,32 @@
         }
       ],
       "display": "Færdigbehandlet i stationært regi"
+    },
+    {
+      "code": "AWA2",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "adm"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2026-11-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AWA"
+        }
+      ],
+      "display": "Færdigbehandlet i stationært regi, afventer SOP"
     },
     {
       "code": "AWB",
@@ -67503,9 +70117,39 @@
         {
           "code": "parent",
           "valueCode": "AZCE31"
+        },
+        {
+          "code": "child",
+          "valueCode": "AZCE31B1"
         }
       ],
       "display": "pN1b: Regional lymfeknudemetastase"
+    },
+    {
+      "code": "AZCE31B1",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "til"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AZCE31B"
+        }
+      ],
+      "display": "pN1b(sn): Sentinel lymfeknudemetastase"
     },
     {
       "code": "AZCE31C",
@@ -67529,9 +70173,39 @@
         {
           "code": "parent",
           "valueCode": "AZCE31"
+        },
+        {
+          "code": "child",
+          "valueCode": "AZCE31C1"
         }
       ],
       "display": "pN1c: Regional lymfeknudemetastase"
+    },
+    {
+      "code": "AZCE31C1",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "til"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AZCE31C"
+        }
+      ],
+      "display": "pN1c(sn): Sentinel lymfeknudemetastase"
     },
     {
       "code": "AZCE32",
@@ -67558,6 +70232,10 @@
         },
         {
           "code": "child",
+          "valueCode": "AZCE321"
+        },
+        {
+          "code": "child",
           "valueCode": "AZCE32A"
         },
         {
@@ -67570,6 +70248,32 @@
         }
       ],
       "display": "pN2: Regional lymfeknudemetastase"
+    },
+    {
+      "code": "AZCE321",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "til"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AZCE32"
+        }
+      ],
+      "display": "pN2(sn): Sentinel lymfeknudemetastase"
     },
     {
       "code": "AZCE32A",
@@ -67649,9 +70353,39 @@
         {
           "code": "parent",
           "valueCode": "AZCE32"
+        },
+        {
+          "code": "child",
+          "valueCode": "AZCE32B1"
         }
       ],
       "display": "pN2b: Regional lymfeknudemetastase"
+    },
+    {
+      "code": "AZCE32B1",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "til"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AZCE32B"
+        }
+      ],
+      "display": "pN2b(sn): Sentinel lymfeknudemetastase"
     },
     {
       "code": "AZCE32C",
@@ -67846,10 +70580,100 @@
         },
         {
           "code": "child",
+          "valueCode": "AZCE40"
+        },
+        {
+          "code": "child",
           "valueCode": "AZCE41"
         }
       ],
       "display": "pTNM, oplysninger om fjernmetastaser"
+    },
+    {
+      "code": "AZCE40",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "til"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AZCE4"
+        },
+        {
+          "code": "child",
+          "valueCode": "AZCE401"
+        },
+        {
+          "code": "child",
+          "valueCode": "AZCE404"
+        }
+      ],
+      "display": "pM0: Ingen fjernmetastaser"
+    },
+    {
+      "code": "AZCE401",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "til"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AZCE40"
+        }
+      ],
+      "display": "pM0(i+): Ingen fjernmetastase, positiv morfologisk ITC"
+    },
+    {
+      "code": "AZCE404",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "til"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AZCE40"
+        }
+      ],
+      "display": "pM0(mol+): Ingen fjernmetastase, positiv non-morfologisk ITC"
     },
     {
       "code": "AZCE41",
@@ -68095,6 +70919,14 @@
         {
           "code": "child",
           "valueCode": "AZCE41C1"
+        },
+        {
+          "code": "child",
+          "valueCode": "AZCE41C2"
+        },
+        {
+          "code": "child",
+          "valueCode": "AZCE41C3"
         }
       ],
       "display": "pM1c: Fjernmetastase"
@@ -68123,7 +70955,7 @@
           "valueCode": "AZCE41C"
         }
       ],
-      "display": "pM1c0: Fjernmetastase, LDH ikke forhøjet"
+      "display": "pM1cA: Fjernmetastase, LDH ikke forhøjet"
     },
     {
       "code": "AZCE41C1",
@@ -68149,7 +70981,59 @@
           "valueCode": "AZCE41C"
         }
       ],
-      "display": "pM1c1: Fjernmetastase, LDH forhøjet"
+      "display": "pM1cB: Fjernmetastase, LDH forhøjet"
+    },
+    {
+      "code": "AZCE41C2",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "til"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AZCE41C"
+        }
+      ],
+      "display": "pM1c1: Fjernmetastase"
+    },
+    {
+      "code": "AZCE41C3",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "til"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "A"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "AZCE41C"
+        }
+      ],
+      "display": "pM1c2: Fjernmetastase"
     },
     {
       "code": "AZCE41D",
@@ -79127,6 +82011,10 @@
         {
           "code": "child",
           "valueCode": "BDDD65"
+        },
+        {
+          "code": "child",
+          "valueCode": "BDDD66"
         }
       ],
       "display": "Tilpasning af høreapparat"
@@ -79286,6 +82174,32 @@
         }
       ],
       "display": "Primær tilpasning af cochlea-implantat"
+    },
+    {
+      "code": "BDDD66",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "pro"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "B"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "BDDD6"
+        }
+      ],
+      "display": "Tilpasning af erstatningshøreapparat"
     },
     {
       "code": "BDDD8",
@@ -204430,6 +207344,10 @@
         },
         {
           "code": "child",
+          "valueCode": "BVAS"
+        },
+        {
+          "code": "child",
           "valueCode": "BVAW"
         }
       ],
@@ -204543,9 +207461,17 @@
         {
           "code": "child",
           "valueCode": "BVAA04"
+        },
+        {
+          "code": "child",
+          "valueCode": "BVAA05"
+        },
+        {
+          "code": "child",
+          "valueCode": "BVAA09"
         }
       ],
-      "display": "Samtaler i forbindelse med indlæggelse"
+      "display": "Samtaler i forbindelse med behandlingsforløb"
     },
     {
       "code": "BVAA00",
@@ -204569,9 +207495,69 @@
         {
           "code": "parent",
           "valueCode": "BVAA0"
+        },
+        {
+          "code": "child",
+          "valueCode": "BVAA00A"
+        },
+        {
+          "code": "child",
+          "valueCode": "BVAA00D"
         }
       ],
       "display": "Visitationssamtale"
+    },
+    {
+      "code": "BVAA00A",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "pro"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "B"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "BVAA00"
+        }
+      ],
+      "display": "Visitationssamtale via telefon"
+    },
+    {
+      "code": "BVAA00D",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "pro"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "B"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "BVAA00"
+        }
+      ],
+      "display": "Visitationssamtale via video"
     },
     {
       "code": "BVAA01",
@@ -204595,9 +207581,69 @@
         {
           "code": "parent",
           "valueCode": "BVAA0"
+        },
+        {
+          "code": "child",
+          "valueCode": "BVAA01A"
+        },
+        {
+          "code": "child",
+          "valueCode": "BVAA01D"
         }
       ],
       "display": "Indlæggelsessamtale"
+    },
+    {
+      "code": "BVAA01A",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "pro"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "B"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "BVAA01"
+        }
+      ],
+      "display": "Indlæggelsessamtale via telefon"
+    },
+    {
+      "code": "BVAA01D",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "pro"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "B"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "BVAA01"
+        }
+      ],
+      "display": "Indlæggelsessamtale via video"
     },
     {
       "code": "BVAA02",
@@ -204621,9 +207667,69 @@
         {
           "code": "parent",
           "valueCode": "BVAA0"
+        },
+        {
+          "code": "child",
+          "valueCode": "BVAA02A"
+        },
+        {
+          "code": "child",
+          "valueCode": "BVAA02D"
         }
       ],
       "display": "Statussamtale"
+    },
+    {
+      "code": "BVAA02A",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "pro"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "B"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "BVAA02"
+        }
+      ],
+      "display": "Statussamtale via telefon"
+    },
+    {
+      "code": "BVAA02D",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "pro"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "B"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "BVAA02"
+        }
+      ],
+      "display": "Statussamtale via video"
     },
     {
       "code": "BVAA03",
@@ -204647,9 +207753,69 @@
         {
           "code": "parent",
           "valueCode": "BVAA0"
+        },
+        {
+          "code": "child",
+          "valueCode": "BVAA03A"
+        },
+        {
+          "code": "child",
+          "valueCode": "BVAA03D"
         }
       ],
       "display": "Evalueringssamtale"
+    },
+    {
+      "code": "BVAA03A",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "pro"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "B"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "BVAA03"
+        }
+      ],
+      "display": "Evalueringssamtale via telefon"
+    },
+    {
+      "code": "BVAA03D",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "pro"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "B"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "BVAA03"
+        }
+      ],
+      "display": "Evalueringssamtale via video"
     },
     {
       "code": "BVAA04",
@@ -204673,9 +207839,241 @@
         {
           "code": "parent",
           "valueCode": "BVAA0"
+        },
+        {
+          "code": "child",
+          "valueCode": "BVAA04A"
+        },
+        {
+          "code": "child",
+          "valueCode": "BVAA04D"
         }
       ],
       "display": "Udskrivningssamtale"
+    },
+    {
+      "code": "BVAA04A",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "pro"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "B"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "BVAA04"
+        }
+      ],
+      "display": "Udskrivningssamtale via telefon"
+    },
+    {
+      "code": "BVAA04D",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "pro"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "B"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "BVAA04"
+        }
+      ],
+      "display": "Udskrivningssamtale via video"
+    },
+    {
+      "code": "BVAA05",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "pro"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "B"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "BVAA0"
+        },
+        {
+          "code": "child",
+          "valueCode": "BVAA05A"
+        },
+        {
+          "code": "child",
+          "valueCode": "BVAA05D"
+        }
+      ],
+      "display": "Stuegang"
+    },
+    {
+      "code": "BVAA05A",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "pro"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "B"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "BVAA05"
+        }
+      ],
+      "display": "Virtuel stuegang via telefon"
+    },
+    {
+      "code": "BVAA05D",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "pro"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "B"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "BVAA05"
+        }
+      ],
+      "display": "Virtuel stuegang via video"
+    },
+    {
+      "code": "BVAA09",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "pro"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "B"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "BVAA0"
+        },
+        {
+          "code": "child",
+          "valueCode": "BVAA09A"
+        },
+        {
+          "code": "child",
+          "valueCode": "BVAA09D"
+        }
+      ],
+      "display": "Anden samtale i behandlingsforløb"
+    },
+    {
+      "code": "BVAA09A",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "pro"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "B"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "BVAA09"
+        }
+      ],
+      "display": "Anden samtale i behandlingsforløb, via telefon"
+    },
+    {
+      "code": "BVAA09D",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "pro"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "B"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "BVAA09"
+        }
+      ],
+      "display": "Anden samtale i behandlingsforløb, via video"
     },
     {
       "code": "BVAA1",
@@ -207176,6 +210574,92 @@
         }
       ],
       "display": "Mundtlig, samt skriftlig information forud f kosmetisk beh."
+    },
+    {
+      "code": "BVAS",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "pro"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "B"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "BVA"
+        },
+        {
+          "code": "child",
+          "valueCode": "BVAS1"
+        }
+      ],
+      "display": "Kommunikation ifm. Borgernær Sundhed"
+    },
+    {
+      "code": "BVAS1",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "pro"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "B"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "BVAS"
+        },
+        {
+          "code": "child",
+          "valueCode": "BVAS10"
+        }
+      ],
+      "display": "Samtaler ifm. patientrettet forebyggelse"
+    },
+    {
+      "code": "BVAS10",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "pro"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "B"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "BVAS1"
+        }
+      ],
+      "display": "Afklarende samtale ifm. patientrettet forebyggelse"
     },
     {
       "code": "BVAW",
@@ -226275,6 +229759,26 @@
         {
           "code": "child",
           "valueCode": "BWHP223"
+        },
+        {
+          "code": "child",
+          "valueCode": "BWHP224"
+        },
+        {
+          "code": "child",
+          "valueCode": "BWHP225"
+        },
+        {
+          "code": "child",
+          "valueCode": "BWHP226"
+        },
+        {
+          "code": "child",
+          "valueCode": "BWHP227"
+        },
+        {
+          "code": "child",
+          "valueCode": "BWHP228"
         }
       ],
       "display": "Medikamentel beh. med betydning for DRG-systemet, liste 2"
@@ -226902,6 +230406,136 @@
         }
       ],
       "display": "Behandling med remifentanil"
+    },
+    {
+      "code": "BWHP224",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "pro"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "B"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "BWHP2"
+        }
+      ],
+      "display": "Behandling med cipaglucosidase alfa"
+    },
+    {
+      "code": "BWHP225",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "pro"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "B"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "BWHP2"
+        }
+      ],
+      "display": "Behandling med clesrovimab"
+    },
+    {
+      "code": "BWHP226",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "pro"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "B"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2025-07-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "BWHP2"
+        }
+      ],
+      "display": "Behandling med semaglutid"
+    },
+    {
+      "code": "BWHP227",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "pro"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "B"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2025-07-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "BWHP2"
+        }
+      ],
+      "display": "Behandling med tirzepatid"
+    },
+    {
+      "code": "BWHP228",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "pro"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "B"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "BWHP2"
+        }
+      ],
+      "display": "Behandling med retifanlimab"
     },
     {
       "code": "BWHW",
@@ -557232,6 +560866,10 @@
         },
         {
           "code": "child",
+          "valueCode": "KFBB55"
+        },
+        {
+          "code": "child",
           "valueCode": "KFBB96"
         }
       ],
@@ -557366,6 +561004,32 @@
         }
       ],
       "display": "Perkut. translum. fjern. af frem.leg. i a. pulm."
+    },
+    {
+      "code": "KFBB55",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "opr"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "K"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "KFBB"
+        }
+      ],
+      "display": "Perkutan translum. fjernelse af lungeemboli i a. pulmonalis"
     },
     {
       "code": "KFBB96",
@@ -567296,6 +570960,10 @@
         },
         {
           "code": "child",
+          "valueCode": "KFGE11"
+        },
+        {
+          "code": "child",
           "valueCode": "KFGE20"
         },
         {
@@ -567356,6 +571024,32 @@
         }
       ],
       "display": "Indsættelse af biologisk trikuspidalklapprotese"
+    },
+    {
+      "code": "KFGE11",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "opr"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "K"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "KFGE"
+        }
+      ],
+      "display": "Perkutan indsættelse af biologisk trikuspidalklapprotese"
     },
     {
       "code": "KFGE20",
@@ -596394,6 +600088,10 @@
         },
         {
           "code": "child",
+          "valueCode": "KJCC35"
+        },
+        {
+          "code": "child",
           "valueCode": "KJCC96"
         },
         {
@@ -596477,9 +600175,39 @@
         {
           "code": "parent",
           "valueCode": "KJCC"
+        },
+        {
+          "code": "child",
+          "valueCode": "KJCC11A"
         }
       ],
       "display": "Torakoskopisk el. laparoskopisk øsofagusresektion"
+    },
+    {
+      "code": "KJCC11A",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "opr"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "K"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "KJCC11"
+        }
+      ],
+      "display": "Samtidig torakoskopisk og laparoskopisk øsofagusresektion"
     },
     {
       "code": "KJCC12",
@@ -596499,6 +600227,10 @@
         {
           "code": "validFrom",
           "valueDateTime": "1996-01-01"
+        },
+        {
+          "code": "validTo",
+          "valueDateTime": "2026-12-31"
         },
         {
           "code": "parent",
@@ -596558,6 +600290,92 @@
         }
       ],
       "display": "Transtorakal øsofagusresektion m. interposition af tarm"
+    },
+    {
+      "code": "KJCC35",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "opr"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "K"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "KJCC"
+        },
+        {
+          "code": "child",
+          "valueCode": "KJCC35A"
+        },
+        {
+          "code": "child",
+          "valueCode": "KJCC35B"
+        }
+      ],
+      "display": "Hybrid (åben og endoskop) øsofagusresekt. m. gastric pull-up"
+    },
+    {
+      "code": "KJCC35A",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "opr"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "K"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "KJCC35"
+        }
+      ],
+      "display": "Øsofagusresekt. m gastric pull-up, hybrid m åben adg. i abd."
+    },
+    {
+      "code": "KJCC35B",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "opr"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "K"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "KJCC35"
+        }
+      ],
+      "display": "Øsofagusresekt. m gastric pull-up, hybrid m åben adg. thorax"
     },
     {
       "code": "KJCC96",
@@ -651343,7 +655161,7 @@
           "valueCode": "KMBA99"
         }
       ],
-      "display": "Tømninger af uterus eft. fødsel og abort"
+      "display": "Tømninger af uterus efter fødsel og abort"
     },
     {
       "code": "KMBA00",
@@ -651369,7 +655187,7 @@
           "valueCode": "KMBA"
         }
       ],
-      "display": "Vakuumaspiration efter fødsel el. abort"
+      "display": "Vakuumaspiration efter fødsel eller abort"
     },
     {
       "code": "KMBA03",
@@ -651395,7 +655213,7 @@
           "valueCode": "KMBA"
         }
       ],
-      "display": "Udskrabning efter fødsel el. abort"
+      "display": "Udskrabning efter fødsel eller abort"
     },
     {
       "code": "KMBA10",
@@ -651421,7 +655239,7 @@
           "valueCode": "KMBA"
         }
       ],
-      "display": "Manuel eksploration af uterus eft. fødsel"
+      "display": "Manuel eksploration af uterus efter fødsel eller abort"
     },
     {
       "code": "KMBA20",
@@ -651477,7 +655295,7 @@
           "valueCode": "KMBA30A"
         }
       ],
-      "display": "Manuel fjernelse af placenta eft. fødsel"
+      "display": "Manuel fjernelse af placenta efter fødsel eller abort"
     },
     {
       "code": "KMBA30A",
@@ -651503,7 +655321,7 @@
           "valueCode": "KMBA30"
         }
       ],
-      "display": "Manuel fjernelse af kotyledoner el fosterhinder eft. fødsel"
+      "display": "Manuel fj. af kotyledoner/fosterhinder eft. fødsel el. abort"
     },
     {
       "code": "KMBA40",
@@ -651559,7 +655377,7 @@
           "valueCode": "KMBA"
         }
       ],
-      "display": "Anden tømning af uterus efter fødsel el. abort"
+      "display": "Anden tømning af uterus efter fødsel eller abort"
     },
     {
       "code": "KMBA99",
@@ -811912,6 +815730,10 @@
         },
         {
           "code": "child",
+          "valueCode": "KQAF70"
+        },
+        {
+          "code": "child",
           "valueCode": "KQAF99"
         }
       ],
@@ -811968,6 +815790,32 @@
         }
       ],
       "display": "Korrektion af øjenbryn på grund af hårtab"
+    },
+    {
+      "code": "KQAF70",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "opr"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "K"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2021-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "KQAF"
+        }
+      ],
+      "display": "Indsættelse af vævsekspander på skalp"
     },
     {
       "code": "KQAF99",
@@ -812328,6 +816176,14 @@
         },
         {
           "code": "child",
+          "valueCode": "KQAJ18"
+        },
+        {
+          "code": "child",
+          "valueCode": "KQAJ19"
+        },
+        {
+          "code": "child",
           "valueCode": "KQAJ20"
         },
         {
@@ -812341,6 +816197,10 @@
         {
           "code": "child",
           "valueCode": "KQAJ35"
+        },
+        {
+          "code": "child",
+          "valueCode": "KQAJ40"
         },
         {
           "code": "child",
@@ -812488,6 +816348,58 @@
       "display": "Løft af øjenbryn med video-endoskop"
     },
     {
+      "code": "KQAJ18",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "opr"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "K"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2021-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "KQAJ"
+        }
+      ],
+      "display": "Løft af pande"
+    },
+    {
+      "code": "KQAJ19",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "opr"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "K"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2021-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "KQAJ"
+        }
+      ],
+      "display": "Løft af pande med video-endoskop"
+    },
+    {
       "code": "KQAJ20",
       "property": [
         {
@@ -812561,9 +816473,39 @@
         {
           "code": "parent",
           "valueCode": "KQAJ"
+        },
+        {
+          "code": "child",
+          "valueCode": "KQAJ30A"
         }
       ],
       "display": "Anden form for ansigtsløftning"
+    },
+    {
+      "code": "KQAJ30A",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "opr"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "K"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2021-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "KQAJ30"
+        }
+      ],
+      "display": "Ansigtsløftning med trådløft"
     },
     {
       "code": "KQAJ35",
@@ -812592,6 +816534,62 @@
       "display": "An. korr. af slap el. overskydende hud på hoved/hals"
     },
     {
+      "code": "KQAJ40",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "opr"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "K"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2021-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "KQAJ"
+        },
+        {
+          "code": "child",
+          "valueCode": "KQAJ40A"
+        }
+      ],
+      "display": "Æstetisk operation på hoved og hals med brug af implantat"
+    },
+    {
+      "code": "KQAJ40A",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "opr"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "K"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2021-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "KQAJ40"
+        }
+      ],
+      "display": "Æstetisk operation med indsættelse af hageimplantat"
+    },
+    {
       "code": "KQAJ99",
       "property": [
         {
@@ -812613,9 +816611,39 @@
         {
           "code": "parent",
           "valueCode": "KQAJ"
+        },
+        {
+          "code": "child",
+          "valueCode": "KQAJ99A"
         }
       ],
       "display": "Anden æstetisk korrektion af hud på hoved/hals"
+    },
+    {
+      "code": "KQAJ99A",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "opr"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "K"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2021-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "KQAJ99"
+        }
+      ],
+      "display": "Læbeløft"
     },
     {
       "code": "KQAU",
@@ -814315,6 +818343,10 @@
         {
           "code": "child",
           "valueCode": "KQBE10CF"
+        },
+        {
+          "code": "child",
+          "valueCode": "KQBE10CG"
         }
       ],
       "display": "Excision af pilonidalcyste på truncus"
@@ -814474,6 +818506,32 @@
         }
       ],
       "display": "Excision af pilonidalcyste med anden plastik"
+    },
+    {
+      "code": "KQBE10CG",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "opr"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "K"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "KQBE10C"
+        }
+      ],
+      "display": "Endoskop. assisteret behandling af pilonidal sygdom (EPSiT)"
     },
     {
       "code": "KQBE10R",
@@ -817384,6 +821442,10 @@
         },
         {
           "code": "child",
+          "valueCode": "KQCJ40"
+        },
+        {
+          "code": "child",
           "valueCode": "KQCJ99"
         }
       ],
@@ -817496,6 +821558,32 @@
         }
       ],
       "display": "Resektion af underhud på overekstremitet"
+    },
+    {
+      "code": "KQCJ40",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "opr"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "K"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2021-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "KQCJ"
+        }
+      ],
+      "display": "Æstetisk operation på overekstremitet med brug af implantat"
     },
     {
       "code": "KQCJ99",
@@ -819580,6 +823668,10 @@
         },
         {
           "code": "child",
+          "valueCode": "KQDJ40"
+        },
+        {
+          "code": "child",
           "valueCode": "KQDJ99"
         }
       ],
@@ -819692,6 +823784,62 @@
         }
       ],
       "display": "Resektion af underhud på underekstremitet"
+    },
+    {
+      "code": "KQDJ40",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "opr"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "K"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2021-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "KQDJ"
+        },
+        {
+          "code": "child",
+          "valueCode": "KQDJ40A"
+        }
+      ],
+      "display": "Æstetisk operation på underekstremitet med brug af implantat"
+    },
+    {
+      "code": "KQDJ40A",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "opr"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "K"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2021-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "KQDJ40"
+        }
+      ],
+      "display": "Æstetisk operation med indsættelse af balleimplantat"
     },
     {
       "code": "KQDJ99",
@@ -828374,6 +832522,10 @@
         },
         {
           "code": "child",
+          "valueCode": "KTJA02"
+        },
+        {
+          "code": "child",
           "valueCode": "KTJA10"
         },
         {
@@ -828440,6 +832592,32 @@
         }
       ],
       "display": "Punktur af peritoneum"
+    },
+    {
+      "code": "KTJA02",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "opr"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "K"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "KTJA"
+        }
+      ],
+      "display": "Intraabdominal nålebiopsi"
     },
     {
       "code": "KTJA10",
@@ -865735,7 +869913,7 @@
           "valueCode": "NAAD6"
         }
       ],
-      "display": "N. cutaneous femoris lateralis blokade"
+      "display": "N. cutaneus femoris lateralis blokade"
     },
     {
       "code": "NAAD626",
@@ -945077,7 +949255,7 @@
           "valueCode": "WD"
         }
       ],
-      "display": "Tumorskanning, F-18-Flourid"
+      "display": "Tumorskanning, F-18-Fluorid"
     },
     {
       "code": "WDTPSFFXX",
@@ -950949,7 +955127,7 @@
           "valueCode": "WK"
         }
       ],
-      "display": "Knogleskintigrafi, F-18-Flourid"
+      "display": "Knogleskintigrafi, F-18-Fluorid"
     },
     {
       "code": "WKBSS19XX",
@@ -970360,6 +974538,10 @@
         },
         {
           "code": "child",
+          "valueCode": "ZM805F0"
+        },
+        {
+          "code": "child",
           "valueCode": "ZM80600"
         },
         {
@@ -974632,6 +978814,10 @@
         },
         {
           "code": "child",
+          "valueCode": "ZM850N2"
+        },
+        {
+          "code": "child",
           "valueCode": "ZM850P2"
         },
         {
@@ -975924,6 +980110,10 @@
         },
         {
           "code": "child",
+          "valueCode": "ZM872C1"
+        },
+        {
+          "code": "child",
           "valueCode": "ZM87303"
         },
         {
@@ -976573,6 +980763,10 @@
         {
           "code": "child",
           "valueCode": "ZM88221"
+        },
+        {
+          "code": "child",
+          "valueCode": "ZM88230"
         },
         {
           "code": "child",
@@ -980557,6 +984751,18 @@
         {
           "code": "child",
           "valueCode": "ZM94243"
+        },
+        {
+          "code": "child",
+          "valueCode": "ZM94244"
+        },
+        {
+          "code": "child",
+          "valueCode": "ZM94246"
+        },
+        {
+          "code": "child",
+          "valueCode": "ZM94247"
         },
         {
           "code": "child",
@@ -990204,6 +994410,32 @@
       "display": "cuniculat karcinom, usikkert om primært eller metastase"
     },
     {
+      "code": "ZM805F0",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "til"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "Z"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "ZM"
+        }
+      ],
+      "display": "solar lentigo"
+    },
+    {
       "code": "ZM80600",
       "property": [
         {
@@ -993481,7 +997713,7 @@
           "valueCode": "ZM"
         }
       ],
-      "display": "basoskvamøst karcinom (metatypisk karcinom)"
+      "display": "basoskvamøst karcinom"
     },
     {
       "code": "ZM80954",
@@ -1018396,6 +1022628,32 @@
       "display": "intracystisk papillær neoplasi med associeret inv. karcinom"
     },
     {
+      "code": "ZM850N2",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "til"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "Z"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "ZM"
+        }
+      ],
+      "display": "atypisk intraduktal proliferation"
+    },
+    {
       "code": "ZM850P2",
       "property": [
         {
@@ -1026966,6 +1031224,32 @@
       "display": "meningealt malignt melanom, usikkert om prim eller met"
     },
     {
+      "code": "ZM872C1",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "til"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "Z"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "ZM"
+        }
+      ],
+      "display": "BAP1-inaktiveret melanocytom (nævus)"
+    },
+    {
       "code": "ZM87303",
       "property": [
         {
@@ -1028529,7 +1032813,7 @@
           "valueCode": "ZM"
         }
       ],
-      "display": "atypisk Spitz tumor"
+      "display": "Spitz melanocytom (atypisk Spitz tumor)"
     },
     {
       "code": "ZM877A0",
@@ -1028919,7 +1033203,7 @@
           "valueCode": "ZM"
         }
       ],
-      "display": "deep penetrating nævus"
+      "display": "deep penetrating melanocytom (nævus)"
     },
     {
       "code": "ZM88000",
@@ -1031362,6 +1035646,32 @@
         }
       ],
       "display": "abdominal fibromatose"
+    },
+    {
+      "code": "ZM88230",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "til"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "Z"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "ZM"
+        }
+      ],
+      "display": "sklerotisk fibrom (storiformt kollagenom)"
     },
     {
       "code": "ZM88231",
@@ -1057590,6 +1061900,84 @@
         }
       ],
       "display": "pleomorft xantoastrocytom"
+    },
+    {
+      "code": "ZM94244",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "til"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "Z"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "ZM"
+        }
+      ],
+      "display": "pleomorft xantoastrocytom, direkte spredning"
+    },
+    {
+      "code": "ZM94246",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "til"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "Z"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "ZM"
+        }
+      ],
+      "display": "metastase, pleomorft xantoastrocytom"
+    },
+    {
+      "code": "ZM94247",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "til"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "Z"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "ZM"
+        }
+      ],
+      "display": "pleomorft xantoastrocytom, recidiv"
     },
     {
       "code": "ZM94249",
@@ -1121893,6 +1126281,10 @@
         {
           "code": "child",
           "valueCode": "ZZ0149W"
+        },
+        {
+          "code": "child",
+          "valueCode": "ZZ0149X"
         }
       ],
       "display": "Klinisk undersøgelse"
@@ -1122331,6 +1126723,10 @@
         {
           "code": "child",
           "valueCode": "ZZ0149WB"
+        },
+        {
+          "code": "child",
+          "valueCode": "ZZ0149WK"
         }
       ],
       "display": "Anden klinisk undersøgelse"
@@ -1122386,6 +1126782,58 @@
         }
       ],
       "display": "Børneundersøgelse"
+    },
+    {
+      "code": "ZZ0149WK",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "pro"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "Z"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2021-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "ZZ0149W"
+        }
+      ],
+      "display": "Forundersøgelse vedrørende kosmetisk behandling"
+    },
+    {
+      "code": "ZZ0149X",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "pro"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "Z"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "ZZ0149"
+        }
+      ],
+      "display": "Anden klinisk undersøgelse i universel anæstesi"
     },
     {
       "code": "ZZ0150",
@@ -1122743,6 +1127191,10 @@
         {
           "code": "child",
           "valueCode": "ZZ0151B"
+        },
+        {
+          "code": "child",
+          "valueCode": "ZZ0151K"
         }
       ],
       "display": "Klinisk kontrol"
@@ -1122858,6 +1127310,32 @@
         }
       ],
       "display": "Kontrol i forbindelse med hjemmebehandling"
+    },
+    {
+      "code": "ZZ0151K",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "pro"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "Z"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2021-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "ZZ0151"
+        }
+      ],
+      "display": "Kontrolundersøgelse efter kosmetisk behandling"
     },
     {
       "code": "ZZ0152",
@@ -1131967,9 +1136445,69 @@
         {
           "code": "parent",
           "valueCode": "ZZ1550"
+        },
+        {
+          "code": "child",
+          "valueCode": "ZZ1550A1"
+        },
+        {
+          "code": "child",
+          "valueCode": "ZZ1550A2"
         }
       ],
       "display": "EORTC-symptomscreening (tværfagligt vurderet)"
+    },
+    {
+      "code": "ZZ1550A1",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "pro"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "Z"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "ZZ1550A"
+        }
+      ],
+      "display": "Kort EORTC-symptomscreening (tværfagligt vurderet)"
+    },
+    {
+      "code": "ZZ1550A2",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "pro"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "Z"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "ZZ1550A"
+        }
+      ],
+      "display": "Udvidet EORTC-symptomscreening (tværfagligt vurderet)"
     },
     {
       "code": "ZZ1550B",
@@ -1144271,6 +1148809,10 @@
         {
           "code": "validFrom",
           "valueDateTime": "2025-04-01"
+        },
+        {
+          "code": "validTo",
+          "valueDateTime": "2026-12-31"
         },
         {
           "code": "parent",
@@ -1166301,6 +1170843,10 @@
         {
           "code": "child",
           "valueCode": "ZZV020R6"
+        },
+        {
+          "code": "child",
+          "valueCode": "ZZV020R7"
         }
       ],
       "display": "Vurdering af angst og depression og anden psykisk tilstand"
@@ -1166580,6 +1171126,32 @@
         }
       ],
       "display": "Vurdering af sværhedsgrad af psykisk sygdom med CGI-S"
+    },
+    {
+      "code": "ZZV020R7",
+      "property": [
+        {
+          "code": "register",
+          "valueCode": "pro"
+        },
+        {
+          "code": "mainGroup",
+          "valueCode": "Z"
+        },
+        {
+          "code": "status",
+          "valueCode": "active"
+        },
+        {
+          "code": "validFrom",
+          "valueDateTime": "2027-01-01"
+        },
+        {
+          "code": "parent",
+          "valueCode": "ZZV020R"
+        }
+      ],
+      "display": "Vurdering af psykopatologisk status"
     },
     {
       "code": "ZZV020S",

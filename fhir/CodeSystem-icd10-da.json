@@ -10,12 +10,12 @@
     "valueBoolean" : true
   }],
   "url" : "http://hl7.dk/fhir/core/CodeSystem/icd10-da",
-  "version" : "2026-06-16",
+  "version" : "2026-12-14",
   "name" : "Icd10DanishTranslations",
   "title" : "ICD-10 Danish translations (as created by SKS)",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-06-16",
+  "date" : "2026-12-14",
   "publisher" : "HL7 Denmark",
   "jurisdiction" : [{
     "coding" : [{
@@ -1159,7 +1159,7 @@
     "code" : "A28",
     "designation" : [{
       "language" : "da",
-      "value" : "Andre dyreoverførte bakterielle infektioner IKA"
+      "value" : "Andre zoonitiske bakterielle infektioner IKA"
     }]
   },
   {
@@ -1187,14 +1187,14 @@
     "code" : "A28.8",
     "designation" : [{
       "language" : "da",
-      "value" : "Anden dyreoverført bakteriel infektion"
+      "value" : "Anden zoonotisk bakteriel infektion"
     }]
   },
   {
     "code" : "A28.9",
     "designation" : [{
       "language" : "da",
-      "value" : "Dyreoverført bakteriel infektion UNS"
+      "value" : "Zoonotisk bakteriel infektion UNS"
     }]
   },
   {
@@ -34535,7 +34535,7 @@
     "code" : "L05",
     "designation" : [{
       "language" : "da",
-      "value" : "Hårrede over halebenet"
+      "value" : "Pilonidalcyste"
     }]
   },
   {
